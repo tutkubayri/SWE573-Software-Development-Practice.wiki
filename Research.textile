@@ -8,3 +8,5 @@ I also got the data from https://ghibliapi.herokuapp.com/films
 I saw that https://ghibliapi.herokuapp.com/films API consists of a for loop that writes the name of the film on the screen.
 
 The data is not the same as we see in databases. That is because they are written in JSON. The reason why JSON is used is it is readable, lightweight and works well with applications that are written in JavaScript.
+
+I started to examine https://www.learnenough.com/git-tutorial/getting_started#code-global_config to learn more about the system of Git.
