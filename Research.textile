@@ -1,4 +1,4 @@
-I watched https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be and learned how to reach Git by codes.
+I watched https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be and learned how to reach Git by codes. After I watched the video, I saw that it is piece of cake when we know how to use the commands and how they work.
 
 I learned that The API is for ruling access point for the server. It is a way to reach data from outside sources.
 
