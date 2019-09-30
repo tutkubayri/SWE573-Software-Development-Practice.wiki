@@ -1,8 +1,10 @@
-I watched https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be and learned how to reach Git by codes. After I watched the video, I saw that it is piece of cake when we know how to use the commands and how they work.
+-RESEARCH ABOUT GIT AND API-
+I watched https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be and learned how to reach Git by codes. If we want to work with other people, the main codes we use are pull, push and fetch. Before I watched the video, I did not think that commit is like labeling. After I watched the video, I saw that it is piece of cake when we know how to use the commands and how they work.
 
+-API-
 I learned that The API is for ruling access point for the server. It is a way to reach data from outside sources.
 
-I know a program called “Postman” and examined https://opencitations.net/wikidata/api/v1#/metadata/{dois} and get data from this API by using Postman. Also learned that I can reach the data by pasting this link on search bar.
+I know a program called “Postman” and examined https://opencitations.net/wikidata/api/v1#/metadata/{dois} and get data from this API by using Postman with GET command. Also learned that I can reach the data by pasting this link on search bar.
 
 I also got the data from https://ghibliapi.herokuapp.com/films
 I saw that https://ghibliapi.herokuapp.com/films API consists of a for loop that writes the name of the film on the screen.
