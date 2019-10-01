@@ -1,8 +1,8 @@
-#RESEARCH ABOUT GIT AND API
+#RESEARCH ABOUT GIT AND API#
 
 I watched https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be and learned how to reach Git by codes. If we want to work with other people, the main codes we use are pull, push and fetch. Before I watched the video, I did not think that commit is like labeling. After I watched the video, I saw that it is piece of cake when we know how to use the commands and how they work.
 
-#API
+#API#
 
 I learned that The API is for ruling access point for the server. It is a way to reach data from outside sources.
 
