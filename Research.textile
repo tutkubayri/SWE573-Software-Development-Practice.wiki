@@ -1,16 +1,16 @@
-*RESEARCH ABOUT GIT AND API*
+<h3>RESEARCH ABOUT GIT AND API</h3>
 
-I watched https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be and learned how to reach Git by codes. If we want to work with other people, the main codes we use are pull, push and fetch. Before I watched the video, I did not think that commit is like labeling. After I watched the video, I saw that it is piece of cake when we know how to use the commands and how they work.
+<p>I watched "Git For Ages 4 And Up":https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be and learned how to reach Git by codes. If we want to work with other people, the main codes we use are: ```pull, push, fetch``` </p> 
+<p>Before I watched the video, I did not think that commit is like labeling. After I watched the video, I saw that it is piece of cake when we know how to use the commands and how they work.</p>
 
 *API*
 
-I learned that The API is for ruling access point for the server. It is a way to reach data from outside sources.
+<p>API is for ruling access point for the server. It is a way to reach data from outside sources.</p>
 
-I know a program called “Postman” and examined https://opencitations.net/wikidata/api/v1#/metadata/{dois} and get data from this API by using Postman with GET command. Also learned that I can reach the data by pasting this link on search bar.
+<p>I used a program called “Postman” and examined "Wikidata REST API":https://opencitations.net/wikidata/api/v1#/metadata/{dois} and get data from this API by using Postman with GET command. Also learned that I can reach the data by pasting this link on search bar.</p>
 
-I also got the data from https://ghibliapi.herokuapp.com/films
-I saw that https://ghibliapi.herokuapp.com/films API consists of a for loop that writes the name of the film on the screen.
+<p>I also got the data from "Herokapp Ghibli API":https://ghibliapi.herokuapp.com/films that consists of a for loop that writes the name of the film on the screen.</p>
 
-The data is not the same as we see in databases. That is because they are written in JSON. The reason why JSON is used is it is readable, lightweight and works well with applications that are written in JavaScript.
+<p>The data is not the same as we see in databases. That is because they are written in JSON. The reason why JSON is used is it is readable, lightweight and works well with applications that are written in JavaScript.</p>
 
-I started to examine https://www.learnenough.com/git-tutorial/getting_started#code-global_config to learn more about the system of Git.
+<p>I started to examine "Learn Enough Git to Be Dangerous":https://www.learnenough.com/git-tutorial/getting_started#code-global_config to learn more about the system of Git.</p>
