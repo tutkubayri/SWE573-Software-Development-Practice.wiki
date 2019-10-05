@@ -1,0 +1,39 @@
+#What is Wikidata?
+
+Wikidata is a free, open knowledge base that everyone can use and edit.
+Wikidata Query Service is a service of Wikidata for examining the results of queries.
+
+```SQL
+SELECT ?item ?itemLabel 
+WHERE 
+{
+  ?item wdt:P31 wd:Q146.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+}
+```
+|     Item      |    Cat Name   |
+| ------------- | ------------- |
+|               |               |
+|               |               |
+
+In https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples, there are lots of sample queries, projects and showcases.
+
+There are also other tools of Wikidata which are Wikidata Image Positions and Wikidata Browse.
+Wikidata Image Positions is a tool that shows relative position within image qualifiers on depicts statements on Wikidata items, and also allows users to add new qualifiers for depicts statements that don’t have them yet.
+Wikidata Browse which browses through items and shows photos, facts, and translations of the items in several languages.
+
+*Adding Footer and Sidebar to Wiki*
+
+To add a footer to the wiki, there is a "+ Add a custom footer" button at the end of the page that you want to add the footer.
+To add a sidebar to the wiki, there is a "+ Add a custom sidebar" button at the end of the "Pages" list that is on the right side of the website.
+
+*Search Wikis*
+
+- To search a wiki according to its name or body text, we need to use **_in:title_** and  **_in:body_** .
+- To search a wiki according to its user's name, repository name or organization name, we need to use **_user: USERNAME_** , **_repo: USERNAME/REPOSITORY_** and **_org: ORGNAME_** .
+- To search a wiki according to its update date, we need to use **_updated: YYYY-MM-DD_** .
+
+*Mentioning People in Wiki*
+
+If we want to mention a person in our wiki, we use "@" and write the person's user name or organization name.
+Ex: @github/support
