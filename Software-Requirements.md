@@ -19,6 +19,7 @@
 - Users should have user names and passwords to enter the system.
 - Users must change the initially assigned login password immediately after the first successful login.
 - Community builder is allowed to create a form for people who share the same interest.
+- Community builders can give community builder role to another user.
 - System should recommand different communities to users according to their interests.
 - Users can post their contributions anonymously.
 - System should check the forms that are filled by users whether if they are harmful or not.
