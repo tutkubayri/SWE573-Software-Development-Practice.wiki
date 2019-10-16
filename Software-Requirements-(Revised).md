@@ -26,4 +26,4 @@
 - Users should have usernames and passwords to enter the system.
 - Users must change the initially assigned login password immediately after the first successful login.
 - Users must create a password according to password complexity rules.
-- System should keep passwords with hash not plain text.
+- System should keep passwords as hashed.
