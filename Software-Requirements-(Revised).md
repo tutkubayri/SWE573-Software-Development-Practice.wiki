@@ -1,6 +1,6 @@
 **Functional Requirements**
 
-- System should allow a user to register.
+- System should allow user to register.
 - Community owner can create a data type for community.
 - Community owner can edit the data type that she/he created.
 - Community owner can make the community inactive before she/he wants to publish it.
@@ -17,9 +17,10 @@
 - User can browse the site without being registered.
 - User cannot create a community without being registered.
 - User cannot create a data type without being registered.
+- User cannot join a community without being registered.
 - User can create a community in one step.
-- Users can post anonymously.
-- Community owner should check the posts of users whether if they are harmful or not.
+- User can post anonymously.
+- Community owner should check the posts in her/his community if they are harmful or not.
 - System should have enough space for keeping the data.
 - System should have a help page to inform users about usage of the system.
 - Users should have usernames and passwords to enter the system.
