@@ -1,6 +1,6 @@
 **Class Diagrams**
 
-![](https://user-images.githubusercontent.com/27138436/67301360-f66dc800-f4f7-11e9-87de-bd2df275c8c5.jpeg)
+![](https://user-images.githubusercontent.com/27138436/67306562-db9f5180-f4ff-11e9-8d7e-68dd2d2f387c.jpeg)
 
 **Use Case Diagrams**
 
