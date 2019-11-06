@@ -14,6 +14,7 @@
 **Week 4:**
 * Revising the requirements - 3,5 hours
 * Creating a new wiki page about revised requirements - 1 hour
+* Creating a mock-up according to the requirements - 2,5 hours
 
 **Week 5:**
 * According to the requirements, started to draw use-case, class and sequence diagrams - 3,5 hours
