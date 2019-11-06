@@ -24,9 +24,9 @@
 * Revising diagrams - 2 hours
 * Starting to build a simple spring boot and angular project - 3 hours
 * Create a basic database in PostgreSQL - 1 hour
-* Making a connection between PostgreSQL and the project
+* Making a connection between PostgreSQL and the project - 1 hour
 
 **Week 7:**
-* Making the transitions between pages of the angular part of the project
-* Adding new communities to the database using the created application
+* Making the transitions between pages of the angular part of the project - Still ongoing
+* Adding new communities to the database using the created application - 0,5 hour 
 
