@@ -6,7 +6,7 @@
 - Community member can edit the data type that she/he created.
 - Community member can fill the data type about her/his interest.
 - System should allow user to filter the contents in her/his community.
-- New created communities come with default post types.
+- New created communities come with a default post type.
 
 **Non-Functional Requirements**
 
