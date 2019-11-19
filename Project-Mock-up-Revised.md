@@ -4,7 +4,7 @@
 
 **Community Page**
 
-![](https://user-images.githubusercontent.com/27138436/69124013-81b48c00-0aab-11ea-83d4-9100e0c77f51.jpg)
+![](https://user-images.githubusercontent.com/27138436/69125530-aa8a5080-0aae-11ea-8deb-acebbd39f725.jpg)
 
 **Sign Up**
 
