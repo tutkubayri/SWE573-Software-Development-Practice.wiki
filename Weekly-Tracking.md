@@ -30,3 +30,11 @@
 * Making the transitions between pages of the angular part of the project - Still ongoing
 * Adding new communities to the database using the created application - 0,5 hour 
 
+**Week 8:**
+* Angular fix - 1,5 hours
+* Backend structure fix - 2 hours
+
+**Week 9:**
+* Community adding and listing - 2 hours
+* Login and Register trial -2 hours
+* Post type adding - 1 hour
