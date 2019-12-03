@@ -26,6 +26,8 @@
     * 4.3 Post data field shall be able to store text, number, date and geo-location.
     * 4.4 Form areas which are URL of an image and URL of a video shall be able to be stored as text.
 
+* **WikiData**
+    * 5.1 Semantic tag fields of communities shall be able to come from WikiData.
 
 **Non-Functional Requirements**
 
