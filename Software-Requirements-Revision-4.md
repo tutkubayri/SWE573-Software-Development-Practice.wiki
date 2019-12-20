@@ -30,13 +30,5 @@
     * 5.4 Q codes and labels of semantic tag fields of communities, community specific post types and posts shall be able to come from WikiData.
 
 **Non-Functional Requirements**
-
     * 1.1 System shall be able to take semantic tags that come from WikiData with elimination of tags that have the same label.
     * 1.2 System shall be able to show semantic tag recommandation from WikiData for not only one word but also how many word that user enters.
-
-
-* 1.1 User shall be able to browse the site without being registered.
-* 1.2 User shall be able to  create a community after being registered.
-* 1.3 User shall be able to create a data type after being registered.
-* 1.4 User shall be able to join a community after being registered.
-* 1.5 User shall be able to create a community in one step.
