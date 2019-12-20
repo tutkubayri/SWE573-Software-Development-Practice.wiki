@@ -30,5 +30,6 @@
     * 5.4 Q codes and labels of semantic tag fields of communities, community specific post types and posts shall be able to come from WikiData.
 
 **Non-Functional Requirements**
-    * 1.1 System shall be able to take semantic tags that come from WikiData with elimination of tags that have the same label.
-    * 1.2 System shall be able to show semantic tag recommandation from WikiData for not only one word but also how many word that user enters.
+
+* 1.1 System shall be able to take semantic tags that come from WikiData with elimination of tags that have the same label.
+* 1.2 System shall be able to show semantic tag recommandation from WikiData for not only one word but also how many word that user enters.
