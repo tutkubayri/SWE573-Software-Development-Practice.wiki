@@ -38,3 +38,20 @@
 * Community adding and listing - 2 hours
 * Login and Register trial -2 hours
 * Post type adding - 1 hour
+
+**Week 10:**
+* Form area addition to post type - 4 hours
+* Post type adding 1 - hour
+
+**Week 11:**
+* Form area addition to post type - 2 hours
+* Post addition - 3 hours
+
+**Week 12:**
+* HTML corrections - 2 hours
+* Requirement of form areas are checked and corrected - 2 hours
+
+**Week 13:**
+* Enum data type addition - 2 hours
+* Advanced search - 3,5 hours
+* Deployment trial - 6 hours
